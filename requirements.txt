@@ -1,0 +1,30 @@
+# FastAPI and web framework dependencies
+fastapi[standard]==0.116.1
+uvicorn[standard]==0.32.1
+
+# Google Cloud and AI dependencies
+google-cloud-aiplatform==1.106.0
+google-cloud-storage==2.19.0
+google-crc32c==1.7.1
+
+# Configuration and validation
+pydantic==2.10.4
+pydantic-settings==2.10.1
+python-dotenv==1.0.1
+
+# HTTP and async support
+httpx==0.28.1
+aiofiles==24.1.0
+
+# Development and testing (optional)
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+
+# Code quality (optional)
+ruff==0.8.4
+black==24.10.0
+mypy==1.13.0
+
+# Logging and monitoring
+structlog==24.4.0
