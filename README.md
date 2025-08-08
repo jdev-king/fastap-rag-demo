@@ -2,6 +2,8 @@
 
 This is a demo project showcasing a FastAPI-based customer service agent using Google Cloud Vertex AI and RAG (Retrieval-Augmented Generation) capabilities.
 
+<img width="100%" src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*e5Pubsohcopriv355ozJXQ.png">
+
 ## Features
 
 - **FastAPI Framework**: Modern, fast web framework for building APIs
